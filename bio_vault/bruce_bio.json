@@ -1,0 +1,84 @@
+{
+  "author": "J. Bruce Eickelman",
+  "born": "Cairo, Illinois, 1953",
+  "raised": "Joliet",
+  "partner": "Debbie — met 1990, Sydney",
+  "children": ["Chris", "Daniel", "Sophie", "Ryan"],
+  "location": "Central Coast, New South Wales, Australia",
+  "publisher": "12X Media Press",
+
+  "author_bio_standard": "J. Bruce Eickelman is a writer, consultant, and founder of 12X Media Press. Over fifty years he has owned and operated businesses across financial services, construction, remote mining, recruitment, hospitality, and real estate. He is a former skydiving instructor with just over thirteen hundred jumps. He lives on the Central Coast of New South Wales, Australia, with his partner Debbie. His children — Chris, Daniel, Sophie, and Ryan — remain the clearest argument he knows for doing the work before it is too late.",
+
+  "life_events": [
+    {
+      "id": "first_jump",
+      "event": "First skydive",
+      "date": "June 1970",
+      "detail": "Forged mother's signature, age 16. Thomas 70 before he knew the name — brought it forth before permission arrived.",
+      "formats": ["wstsk", "skydiver_guide"],
+      "thomas_70_note": "Brought it forth before permission arrived."
+    },
+    {
+      "id": "richard_loss",
+      "event": "Lost best friend Richard during a jump",
+      "date": "late 1970s",
+      "detail": "The most direct memoir scene: what you carry after loss. What continuing to jump means.",
+      "formats": ["skydiver_guide"],
+      "thomas_70_note": "What continuing to jump means after loss — the cost of not bringing it forth."
+    },
+    {
+      "id": "freeport_burning_cross",
+      "event": "Burning cross on family lawn, Freeport TX",
+      "date": null,
+      "detail": "Father Jay ran jazz nightclub in Freeport TX, fostered racial integration. Klan burned a cross on the family lawn. Family forced to leave.",
+      "formats": ["thriller", "framework"],
+      "thomas_70_note": "The cost of standing for what is right — bringing forth what is within you destroys comfort and safety."
+    },
+    {
+      "id": "met_debbie",
+      "event": "Met Debbie",
+      "date": "1990, Sydney",
+      "detail": "The Hour I Am Given source material. What is finally brought forth after years of not bringing it.",
+      "formats": ["literary_fiction"],
+      "thomas_70_note": "What is finally brought forth after years of withholding."
+    },
+    {
+      "id": "gfc_home_loss",
+      "event": "Lost family home in the GFC",
+      "date": null,
+      "detail": "The credential that makes Return to Grown-Up Capitalism credible. First-person consequence, not theory.",
+      "formats": ["framework"],
+      "thomas_70_note": "The destruction that follows when systems fail to bring forth what is within them."
+    },
+    {
+      "id": "juicy_bruceee_burger",
+      "event": "Juicy Bruceee burger ritual",
+      "date": null,
+      "detail": "Legacy ScrollBox anchor scroll. The specific ritual that children will remember. Not abstract wisdom — the actual thing.",
+      "formats": ["scrollbox"],
+      "thomas_70_note": null
+    },
+    {
+      "id": "horseshoe_lake",
+      "event": "Horseshoe Lake near-drowning",
+      "date": null,
+      "detail": "Saved by Cliffton. What receiving help requires.",
+      "formats": ["youth", "skydiver_guide"],
+      "thomas_70_note": "What you must bring forth to accept help."
+    },
+    {
+      "id": "tumbleweed_connection",
+      "event": "Tumbleweed Connection, 1970",
+      "date": "1970",
+      "detail": "Defining album, defining year. Most personal WSTSK book. Only Bruce can write it. Highest authenticity score.",
+      "formats": ["wstsk"],
+      "thomas_70_note": "The album that named what he was already living."
+    }
+  ],
+
+  "father": {
+    "name": "Jay Eickelman",
+    "detail": "Ran jazz nightclub in Freeport TX. Fostered racial integration at personal cost. Klan burned cross on family lawn; family forced to leave.",
+    "formats": ["thriller", "framework", "moral_argument"]
+  }
+}
